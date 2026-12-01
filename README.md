@@ -1,5 +1,5 @@
 ## About me
-### 4th year B.A. student, Faculty of Economics, PEARL Program, Keio University
+### B.A. in Economics @ Keio University (PEARL '27)
 ### 1.8+ years of experiences in building BtoB SaaS products at internships
 I also indulge in a wee bit of lifting heavy stuff
 Big 3 Total: 490 kgs

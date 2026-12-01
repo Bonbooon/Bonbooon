@@ -1,6 +1,6 @@
 ## About me
-### 3rd-year student, Faculty of Economics, PEARL Program, Keio University
-### 1.5+ years of experiences in building BtoB SaaS products at internships
+### 4th year B.A. student, Faculty of Economics, PEARL Program, Keio University
+### 1.8+ years of experiences in building BtoB SaaS products at internships
 
 <p align="left"> 
   <img alt="Top Langs" height="200px" width="353px" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Bonbooon&layout=compact&show_icons=true&theme=synthwave" />
